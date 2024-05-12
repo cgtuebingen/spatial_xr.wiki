@@ -15,7 +15,14 @@ Gehe zu 'Window' -> 'Package Manager' und installiere die folgenden Pakete aus d
 * Gehe zu 'Edit' -> 'Project Settings' -> 'XR Plug-in Management' und aktiviere 'OpenXR'
 * Unter 'XR Plug-in Management' soll jetzt 'OpenXR' stehen, wo man 'Hand Interaction Poses' und 'Hand Tracking Subsystem' mit dem klick aktivieren muss, damit später hand tracking funktioniert
 
-Andere Schritte kommen noch ....
+
+**Task02**: Wie exportiert man aus Blender?
+
+Die Blender-Objekte können als FBX-Dateien exportiert werden.
+
+Für den Export nach Unity ebenfalls wichtig: Alle Skalierungen müssen normalisiert sein. Falls dem nicht so ist, die Modelle im Object Mode selektieren, Ctrl-A drücken und 'Scale' wählen.
+
+video: https://www.youtube.com/watch?v=yloupOUjMOA
 
 
 
