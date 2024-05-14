@@ -1,7 +1,7 @@
 
 In dieser Woche geht es darum, unsere erste Recherche zu den jeweiligen Themen durchzuführen und die Ziele für unseren ersten Sprint bis zum 16. Mai zu erreichen. Gestern haben wir vier Teams gebildet:
 
-	1. 3D-Objekt: Dominik, Ketevan und Gellert
+	1. 3D-Objekt: Dominik und Ketevan
 	2. Wetterdaten: Till und Felix
 	3. Berührung & Interaktion: Erencan und Christian
 	4. Anzeige: Fabio und Gellert
