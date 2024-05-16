@@ -1,1 +1,1 @@
-![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148436213/6e3c73b3-bcc4-4075-8fbc-1d0b49b20cba)
+![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148436213/185a9240-7512-4c49-8a0f-31e923d21060)
