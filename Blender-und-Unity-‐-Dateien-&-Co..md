@@ -14,3 +14,11 @@ Wir haben nun ein wunderschönes 3D Objekt in Blender erstellt und möchten dies
 ![Screenshot (4)](https://github.com/cgtuebingen/spatial_xr/assets/148374221/494181ef-dcf0-4984-8fe2-3cd2307a1eed)
 
 Einfach in Blender auf File->Export->FBX auswählen. Und das wäre getan :)
+
+## Achtung: Materialien und Texturen
+Wenn das Objekt Materialien, oder Texturen aus blender verwenden soll, muss man im Export Menü für fbx Dateien ein par Optionen ändern.
+
+![Screenshot (5)](https://github.com/cgtuebingen/spatial_xr/assets/148374221/ee7958bb-2db2-4642-a4e3-16611bef8d4b)
+Im Export Menü muss bei Path Mode -> Kopieren ausgewählt werden und die eingebetteten Texturen mit einem Klick auf den Button rechts daneben mit exportiert werden. In Unity werden die Texturen trotzdem nicht direkt angezeigt, sie sind noch in der FBX-Datei "verpackt". Sehen kann man sie, wenn man im Unity Objekt Inspektor auf Extract Materials klickt. <br>
+![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148374221/8bf5e487-3c02-4aaf-8120-03820d2a9c36)
+
