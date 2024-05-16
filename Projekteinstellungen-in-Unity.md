@@ -56,3 +56,9 @@ Hier muss man auf das Warndreieck klicken und bei den Punkten, wo "Fix" angebote
 6. Mit Ausgewählter Brille und auf "Build and Run" wird die Anwendung Compiled und an die Brille gesendet und ausgeführt
 
 Damit sollten die Projekteinstellungen in Ordnung sein. Was in der Szene alles benötigt wird, für reibungslosen VR/AR Betrieb, wird in einem anderen Wiki beschrieben.
+
+### Hilfreiche Unity Pakete:
+* AR Paket: <br>
+![](https://github.com/cgtuebingen/spatial_xr/assets/148374221/45707529-562f-4427-b0e3-30eba306ceda)
+* VR Paket: <br>
+![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148374221/050bf262-e378-41f6-878d-be0b9f051adf)
