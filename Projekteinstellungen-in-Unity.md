@@ -62,3 +62,4 @@ Damit sollten die Projekteinstellungen in Ordnung sein. Was in der Szene alles b
 ![](https://github.com/cgtuebingen/spatial_xr/assets/148374221/45707529-562f-4427-b0e3-30eba306ceda)
 * VR Paket: <br>
 ![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148374221/050bf262-e378-41f6-878d-be0b9f051adf)
+* Universal RP (Render Pipeline)
