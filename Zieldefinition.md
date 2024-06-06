@@ -1,8 +1,7 @@
 ![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148436213/53ce286e-dd40-4ecb-af54-c77f6dd9b5dc)
 ![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148436213/b92fed6d-d759-4b84-9f3c-4a45c814a71e)
-1. Bewegbarer Globus mit ein/aus Icon
-- wenn "on" beleuchteter Globus mit Menü/Temperatur/Suchbar/Uhrzeit und Datum
-- wenn "off" Globus (dunkel) mit On/Off Symbol(Mond) davor
+1. Frei Bewegbarer Globus
+- beleuchteter Globus mit Menü/Temperatur/Suchbar/Uhrzeit und Datum
 2. Bei Sucheingabe 2d Keyboard welches den aktuellen Standort anzeigt
 3. Bei Uhrzeit/Datum Räder zum verändern durch Interaction
 3.1. Möglichkeit zum linken von Uhrzeit Globus:
