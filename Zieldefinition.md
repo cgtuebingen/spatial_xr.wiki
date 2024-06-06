@@ -19,6 +19,7 @@
 5. Beim Reinzoomen -> wie z.B. Google Maps/Earth 3d Kugel wo man dann halt die Gegend/Umgebung sieht auf der ganzen Kugel, d.h. der Rest der Karte/des Planeten wird nach hinten/innen verkrümmt/geschoben 
 bzw. es wird eine neue Karte geladen und auf die Kugel gemappt
 
-6. Wetterkarte und animationen werden in Hexagons geladen
 
+Vorschläge:
+6. Wetterkarte und animationen werden in Hexagons geladen
 7. 5 zoom schritte mit z.B. jeweils 360 324 252 144 36 Hexagons
