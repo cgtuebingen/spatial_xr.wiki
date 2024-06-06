@@ -21,5 +21,7 @@ bzw. es wird eine neue Karte geladen und auf die Kugel gemappt
 
 
 Vorschläge:
+
 6. Wetterkarte und animationen werden in Hexagons geladen
+
 7. 5 zoom schritte mit z.B. jeweils 360 324 252 144 36 Hexagons
