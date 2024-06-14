@@ -3,13 +3,17 @@ Zunächst stellt sich die Frage: "Welche Objekte benötigen wir in unserer Szene
 Diese soll hier geklärt werden.
 
 # Installierte Pakete:
-* AR Paket
-* VR Paket
-* Universelle Render Pipeline (URP)
+-> Siehe anderer Guide:
+https://github.com/cgtuebingen/spatial_xr/wiki/Projekteinstellungen-in-Unity
+
 
 # Liste benötigter Objekte:
-* GameObjekt (Session)
-* Camera Komponente (AR)
-* URP Render
+* XR Origin(XR Rig)
+-> Dieser bekommt als Subkomponente einen AR Camera Manager, der Tracking Modus sollte auf Device gestellt werden. Die Subkomponente der Kamera sollte einen Background Type Solid Color mit voller Transparenz bekommen.
+* AR Session
+-> Hier müssen AR Input Manager und AR Session als Komponenten hinein.
+* XR Interaction Manager
+-> Braucht vorerst nur ein XR Interaction Manager.
 
-TODO -> Herausfinden, wie man MR Rendering mit URP hinbekommt...
+
+Und damit hat man auch schon eine Passtrough fähige Szene in Unity. Zum Testen des Passtroughs muss die App in die Brille geladen werden. Controllerfunktionen und Handtracking, sind dabei nicht dabei.
