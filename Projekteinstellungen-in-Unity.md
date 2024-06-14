@@ -52,15 +52,16 @@ Das XR Plugin Management muss man installieren, falls noch nicht geschehen.
 Hier muss man auf das Warndreieck klicken und bei den Punkten, wo "Fix" angeboten wird einfach "Fix"/"Fix All" drücken.
 
 4. Im OpenXR Plugin müssen nun noch einige Einstellungen vorgenommen werden, entsprechend den Screenshots: 
-![OpenXR-AndroidSettings](https://github.com/cgtuebingen/spatial_xr/assets/148374221/eb2e1f12-a211-4d62-8e8d-145d9e9b4c68)
- <br >Und für den PC: <br>
-![OpenXR-PCSettings](https://github.com/cgtuebingen/spatial_xr/assets/148374221/9a279c2a-f467-481c-b1ab-f48be619c33c)
+![OpenXR-AllFeatures](https://github.com/cgtuebingen/spatial_xr/assets/148374221/24e0dd64-f103-4705-bf13-793b9dfd89bc)
+![OpenXR-MetaQuest](https://github.com/cgtuebingen/spatial_xr/assets/148374221/00150c39-b10a-4959-91a2-71e8f84fc601)
+![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148374221/bb0d4d8a-80e6-44a5-8423-ff97d60595e6)
+In der Projekt Validierung sollte alles mit Fix All behandelt werden und gegebenenfalls manuell fixen.
 
 
 
 5. Bei File->Build Settings sollte nun nach Refreshen die Brille angezeigt werden: <br>
 ![BuildSettings](https://github.com/cgtuebingen/spatial_xr/assets/148374221/7ae4bde7-ed92-42fb-8884-623412144541)
-<br> Wichtig ist hier auch, das man im Android Punkt ist.
+<br> Wichtig ist hier auch, das man im Android Punkt ist da auf der Quest eine modifizierte Android Version läuft.
 
 6. Mit Ausgewählter Brille und auf "Build and Run" wird die Anwendung Compiled und an die Brille gesendet und ausgeführt
 
