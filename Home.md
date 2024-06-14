@@ -1,1 +1,1 @@
-Welcome to the spatial_xr wiki!
+Willkommen auf der Wiki Seite des SpatialXR - Weather Globe Projekts.
