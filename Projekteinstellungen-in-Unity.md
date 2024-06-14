@@ -24,11 +24,20 @@ Hier gibt es mehrere Möglichkeiten:
 
 * Ein 3D Template verwenden und alles manuell einstellen (auf welches hier genauer eingegangen wird)
 ![3D Template](https://github.com/cgtuebingen/spatial_xr/assets/148374221/bfa5064b-c498-4dd0-a897-56259c5f7625)
+Am besten man lädt hier direkt ein Projekt mit URP (Universal Render Pipeline) installiert. (Ist für OpenXR mit Meta ein muss!)
 
-
-Zum erstellen des Projektes auf Create Projekt drücken. Es lassen sich davor auch die Order auswählen, in welchen man die Projektdateien Speichern möchte (rechte Seite im Projekterstellungsfenster).
+Zum Erstellen des Projektes auf Create Projekt drücken. Es lassen sich davor auch die Order auswählen, in welchen man die Projektdateien Speichern möchte (rechte Seite im Projekterstellungsfenster).
 
 ### Aktivieren von XR im 3D Template
+
+Fürs MR Development brauchen wir noch einige Pakete, welche man im Plugin Manager bekommen kann (alle mit Dependencies):
+* AR Foundation [com.unity.xr.arfoundation]
+* OpenXR Plugin [com.unity.xr.openxr]
+* Unity OpenXR Meta [com.unity.xr.meta-openxr]
+* XR Core Utilities [com.unity.xr.core-utils]
+* XR Interaction Toolkit [com.unity.xr.interaction.toolkit]
+* XR Legacy Input Helpers (für alte Versionen) [com.unity.xr.legacyinputhelpers]
+* XR Plugin Management [com.unity.xr.management]
 
 Um das "normale" 3D Template auf MR Development umzustellen, muss man folgende Schritte ausführen:
 
