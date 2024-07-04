@@ -1,6 +1,3 @@
-Sure, here's a well-formatted version of your text suitable for a GitHub README or similar document:
-
----
 
 # Deployment Options for Quest Development
 
