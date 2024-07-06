@@ -5,7 +5,7 @@
 * [Goal Definition](https://github.com/cgtuebingen/spatial_xr/wiki/Zieldefinition)
 
 **Project Configuration**
-* [Projekteinstellungen in Unity](https://github.com/cgtuebingen/spatial_xr/wiki/Projekteinstellungen-in-Unity)
+* [Unity Project Settings](https://github.com/cgtuebingen/spatial_xr/wiki/Projekteinstellungen-in-Unity)
 * [See Unity Projekt on the Quest](https://github.com/cgtuebingen/spatial_xr/wiki/See-Unity-Projekt-on-the-Quest)
 
 **Development**
