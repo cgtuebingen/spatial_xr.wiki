@@ -1,1 +1,1 @@
-## Welcome to the spatial_xr wiki!
+Welcome to the spatial_xr wiki!
