@@ -1,10 +1,21 @@
-Ziel: Tastatur für Standorteingabe
+**Goal:** Create a keyboard for entering locations.
 
-User Story:
-Ich klicke in der Basisdaten UI Fläche auf meinen Aktuellen Standort und eine Tastatur taucht vor mir auf. mit einem angehefteten kleinen Eingabefenster. Es ist mir nun ermöglicht, entweder mit Handtracking, oder mit Kontroller die Tastatur zu bedienen
+**User Story:**
+When I click on my current location in the basic data UI, a keyboard appears with a small input window. I can type using hand tracking or a controller.
 
-Keyboard template: Wir haben 'Spatial Keyboard' von Unity benutzt
 
-* Link: https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.0/manual/samples-spatial-keyboard.html#demo-
-* Wie es in Unity aussieht: ...
+**Keyboard Template**: We used the 'Spatial Keyboard' from Unity.
+
+See Template Link here: https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.0/manual/samples-spatial-keyboard.html#demo-scene
+
+
+**Unity Implementation:**
+
+Describe the implemetation in Unity ....
+
+https://github.com/cgtuebingen/spatial_xr/assets/167622423/b2712914-868f-4103-b903-8d45f082a7fc
+
+
+**Challenges:**
+* Hand Tracking: Ensuring precise typing with hand movements?
 
