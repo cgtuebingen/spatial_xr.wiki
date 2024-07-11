@@ -1,7 +1,7 @@
 **Introduction**
 
 * [Welcome](https://github.com/cgtuebingen/spatial_xr/wiki)
-* [Goal Definition](https://github.com/cgtuebingen/spatial_xr/wiki/Zieldefinition)
+* [Goal Definition](https://github.com/cgtuebingen/spatial_xr/wiki/Goaldefinition)
 
 **Project Configuration**
 * [Unity Project Settings](https://github.com/cgtuebingen/spatial_xr/wiki/Projekteinstellungen-in-Unity)
