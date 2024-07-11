@@ -1,5 +1,5 @@
 ![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148436213/53ce286e-dd40-4ecb-af54-c77f6dd9b5dc)
-![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148436213/b92fed6d-d759-4b84-9f3c-4a45c814a71e)
+
 1. Frei Bewegbarer Globus
 - beleuchteter Globus mit Menü/Temperatur/Suchbar/Uhrzeit und Datum
 2. Bei Sucheingabe 2d Keyboard welches den aktuellen Standort anzeigt
@@ -25,3 +25,6 @@ Vorschläge:
 6. Wetterkarte und animationen werden in Hexagons geladen
 
 7. 5 zoom schritte mit z.B. jeweils 360 324 252 144 36 Hexagons
+
+![grafik](https://github.com/cgtuebingen/spatial_xr/assets/144686557/8316ed09-597a-4516-815a-9fa1a65885ab)
+
