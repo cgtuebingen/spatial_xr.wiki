@@ -1,4 +1,3 @@
-# Welcome!
 
 Using 2D in VR seems like a waste of space so much more dimensions to use!
 Work seems boring and lifeless in XR and your are a littl cut from the outer world. Studing in Rain would be nice, huh?
