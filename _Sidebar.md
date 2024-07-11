@@ -1,7 +1,6 @@
 **Introduction**
 
-* [Home](https://github.com/cgtuebingen/spatial_xr/wiki)
-* [What is Weather‐Globe?](https://github.com/cgtuebingen/spatial_xr/wiki/What-is-Weather%E2%80%90Globe)
+* [Welcome](https://github.com/cgtuebingen/spatial_xr/wiki)
 * [Goal Definition](https://github.com/cgtuebingen/spatial_xr/wiki/Zieldefinition)
 
 **Project Configuration**
