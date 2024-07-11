@@ -6,16 +6,22 @@
 
 This is the Wiki Page of the cgtuebingen SpatialXR Weather Globe Project. This team project by Informatics and Cognitive Science students is part of their university course program at the Eberhards Karls University Tuebingen. 
 
-The Task:
+## The Task:
 
 Design a small interactable 3D object for XR, work as a Team and document your progress well.
 Presents your process as well as the the product in a final Presentation.
 
 Graded will the your work as team and the final presentation. Of course but lesser, the final product.
 
+
 Have a look around and let us guide you through our Development process and maybe you will learn something yourself by watching us learn.:D
 
-The Spatial_Xr Team,
+
+This is a work in progress. Tune in and see what we're up to.
+
+Enjoy!
+
+The Spatial_Xr Team
 
 
 
