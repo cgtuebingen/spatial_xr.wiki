@@ -4,14 +4,18 @@
   <image src= "https://github.com/cgtuebingen/spatial_xr/assets/167622423/2f3baba1-a2db-401d-a2bf-7c17ca3a8fad">
 </p>
 
-This is the Wiki Page of the cgtuebingen SpatialXR Weather Globe Project. This team project by Informatics and Cognitive Science students is part of their university course program.
+This is the Wiki Page of the cgtuebingen SpatialXR Weather Globe Project. This team project by Informatics and Cognitive Science students is part of their university course program at the Eberhards Karls University Tuebingen. 
 
-We chose to design a small interactable 3D object in XR since only using 2D in VR seems like a waste of space. Hence, the Weather Globe! An interactive XR globe that can be added to your XR environment to immerse yourself in the weather of your choice.
+The Task:
 
-- **Snow like in Antarctica?** No problem!
-- **Rain like in London?** No problem!
-  
-See the weather forecast for your destination immersively or prepare to work under the same conditions you will have on your work trip.
+Design a small interactable 3D object for XR, work as a Team and document your progress well.
+Presents your process as well as the the product in a final Presentation.
 
-This is a work in progress. Tune in and see what we're up to.
-Enjoy!
+Graded will the your work as team and the final presentation. Of course but lesser, the final product.
+
+Have a look around and let us guide you through our Development process and maybe you will learn something yourself by watching us learn.:D
+
+The Spatial_Xr Team,
+
+
+
