@@ -18,5 +18,5 @@ https://github.com/cgtuebingen/spatial_xr/wiki/Projekteinstellungen-in-Unity
 ![Scene](https://github.com/cgtuebingen/spatial_xr/assets/148374221/c1b96f08-9134-465c-9dcb-77cd92c64606)
 
 
-
-Und damit hat man auch schon eine Passtrough fähige Szene in Unity. Zum Testen des Passtroughs muss die App in die Brille geladen werden. Controllerfunktionen und Handtracking, sind dabei nicht dabei.
+With this we have a Unity scene with passthrough. For testing the app has to be loaded into the VR Goggles.
+Controller- and handtracking are not yet included.
