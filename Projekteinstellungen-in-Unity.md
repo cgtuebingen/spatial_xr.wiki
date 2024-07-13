@@ -1,76 +1,73 @@
-# VR/MR/XR Entwicklung mit Unity:
+# VR/MR/XR Development with Unity:
 
-## Vorbereitung:
+## Preparation:
 
-Zunächst muss im Unity Hub sichergestellt werden, dass die installierte Unity Version auch Android unterstützt, da das in der Meta Quest 3 eingesetzte Horizon OS auf Android basiert.
+First, ensure in the Unity Hub that the installed Unity version supports Android, as the Horizon OS used in the Meta Quest 3 is based on Android.
 
-Im Unity Hub erkennt man dies daran:
+You can recognize this in the Unity Hub:
 
 ![AndroidSupported](https://github.com/cgtuebingen/spatial_xr/assets/148374221/7b246c8f-e3f0-44d4-997f-05ae1c375445)
 
+Furthermore, a Quest with an activated, set up developer account should be available (note that the debug mode and developer mode must be active on the headset and in the app! It is best to connect the headset via cable!).
 
-Des Weiteren sollte eine Quest mit Aktivierten, eingerichteten Entwickleraccount vorhanden sein (Achtung der Debug Modus und Entwicklermodus muss auf der Brille und in der App Aktiv sein! Am besten die Brille über Kabel verbinden!).
+## Creating the Project:
 
-## Erstellen des Projektes:
+There are several options:
 
-Hier gibt es mehrere Möglichkeiten:
-
-* Ein vorgefertigtes VR Template verwenden 
+* Use a pre-made VR template 
 ![VR Template](https://github.com/cgtuebingen/spatial_xr/assets/148374221/3d2b0f00-ae5b-4eb2-9996-cab7c47f2845)
 
-* Ein vorgefertigtes MR Template verwenden
+* Use a pre-made MR template
 ![MR Template](https://github.com/cgtuebingen/spatial_xr/assets/148374221/aa598a4d-615a-4edb-a2ff-12f05d1d5311) 
 
-
-* Ein 3D Template verwenden und alles manuell einstellen (auf welches hier genauer eingegangen wird)
+* Use a 3D template and set everything manually (which is explained in more detail below)
 ![3D Template](https://github.com/cgtuebingen/spatial_xr/assets/148374221/bfa5064b-c498-4dd0-a897-56259c5f7625)
-Am besten man lädt hier direkt ein Projekt mit URP (Universal Render Pipeline) installiert. (Ist für OpenXR mit Meta ein muss!)
 
-Zum Erstellen des Projektes auf Create Projekt drücken. Es lassen sich davor auch die Order auswählen, in welchen man die Projektdateien Speichern möchte (rechte Seite im Projekterstellungsfenster).
+It is best to directly load a project with URP (Universal Render Pipeline) installed (a must for OpenXR with Meta!).
 
-### Aktivieren von XR im 3D Template
+To create the project, press Create Project. You can also select the folder where you want to save the project files (right side in the project creation window).
 
-Fürs MR Development brauchen wir noch einige Pakete, welche man im Plugin Manager bekommen kann (alle mit Dependencies):
+### Activating XR in the 3D Template
+
+For MR development, we need several packages, which can be obtained from the Plugin Manager (all with dependencies):
 * AR Foundation [com.unity.xr.arfoundation]
 * OpenXR Plugin [com.unity.xr.openxr]
 * Unity OpenXR Meta [com.unity.xr.meta-openxr]
 * XR Core Utilities [com.unity.xr.core-utils]
 * XR Interaction Toolkit [com.unity.xr.interaction.toolkit]
-* XR Legacy Input Helpers (für alte Versionen) [com.unity.xr.legacyinputhelpers]
+* XR Legacy Input Helpers (for older versions) [com.unity.xr.legacyinputhelpers]
 * XR Plugin Management [com.unity.xr.management]
 
-Um das "normale" 3D Template auf MR Development umzustellen, muss man folgende Schritte ausführen:
+To convert the "normal" 3D template to MR development, follow these steps:
 
-1. In die Projekteinstellungen navigieren (oben links -> Edit -> Project Settings -> XR Plugin Management [ganz unten in der Liste])
+1. Navigate to the project settings (top left -> Edit -> Project Settings -> XR Plugin Management [at the very bottom of the list])
 ![UnityProjectSettings](https://github.com/cgtuebingen/spatial_xr/assets/148374221/b6e27974-60bc-4c60-966c-0d1bd50243fd)
-Das XR Plugin Management muss man installieren, falls noch nicht geschehen.
+You need to install XR Plugin Management if it hasn't been done already.
 
-2. Im XRPlugin muss man nun einige Optionen aktivieren. Es gilt zu beachten, dass man hier für die Entwicklung auf der Quest 3, mehrere Möglichkeiten hat. Man kann sowohl Oculus als Plugin Provider auswählen, als auch OpenXR. Wenn man nur für die Oculus Quest 3 entwickeln möchte, empfiehlt sich Oculus zu wählen. Wenn man aber Cross-Platform Kompabilität haben möchte, also die Möglichkeit die App auch in Brillen anderer Hersteller auszuführen, so ist OpenXR die bessere Wahl. Wir wählen hier OpenXR. Für eine genaue Ansicht, welcher Plugin Provider, für wen geeignet ist, gibt es auf der Seite: [Unity - Manual: VR development in Unity](https://docs.unity3d.com/Manual/VROverview.html) im Unterpunkt "VR provider plug-ins".
+2. In the XR Plugin, you need to activate several options. Note that for development on the Quest 3, there are multiple options. You can choose either Oculus as the plugin provider or OpenXR. If you only want to develop for the Oculus Quest 3, it is recommended to choose Oculus. However, if you want cross-platform compatibility, meaning the ability to run the app on headsets from other manufacturers, OpenXR is the better choice. We choose OpenXR here. For a detailed view of which plugin provider is suitable for whom, refer to: [Unity - Manual: VR development in Unity](https://docs.unity3d.com/Manual/VROverview.html) under the subheading "VR provider plug-ins."
 
-3. Nach herunterladen und Aktivieren vom OpenXR Plugin, wird man bei erstmaliger Einrichtung eine Warnung vorfinden:
+3. After downloading and activating the OpenXR Plugin, you will encounter a warning during the initial setup:
 ![OpenXRWarning](https://github.com/cgtuebingen/spatial_xr/assets/148374221/e410e821-280a-4eb5-b9ef-176784d565a1)
-Hier muss man auf das Warndreieck klicken und bei den Punkten, wo "Fix" angeboten wird einfach "Fix"/"Fix All" drücken.
+Here, you need to click on the warning triangle and simply press "Fix"/"Fix All" where "Fix" is offered.
 
-4. Im OpenXR Plugin müssen nun noch einige Einstellungen vorgenommen werden, entsprechend den Screenshots: 
+4. In the OpenXR Plugin, several settings need to be configured as shown in the screenshots: 
 ![OpenXR-AllFeatures](https://github.com/cgtuebingen/spatial_xr/assets/148374221/24e0dd64-f103-4705-bf13-793b9dfd89bc)
 ![OpenXR-MetaQuest](https://github.com/cgtuebingen/spatial_xr/assets/148374221/00150c39-b10a-4959-91a2-71e8f84fc601)
 ![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148374221/bb0d4d8a-80e6-44a5-8423-ff97d60595e6)
-In der Projekt Validierung sollte alles mit Fix All behandelt werden und gegebenenfalls manuell fixen.
+In the project validation, everything should be handled with "Fix All" and fixed manually if necessary.
 
-
-
-5. Bei File->Build Settings sollte nun nach Refreshen die Brille angezeigt werden: <br>
+5. In File->Build Settings, the headset should now appear after refreshing: <br>
 ![BuildSettings](https://github.com/cgtuebingen/spatial_xr/assets/148374221/7ae4bde7-ed92-42fb-8884-623412144541)
-<br> Wichtig ist hier auch, das man im Android Punkt ist da auf der Quest eine modifizierte Android Version läuft.
+<br> It is also important to be in the Android section since a modified Android version runs on the Quest.
 
-6. Mit Ausgewählter Brille und auf "Build and Run" wird die Anwendung Compiled und an die Brille gesendet und ausgeführt
+6. With the selected headset, click on "Build and Run" to compile the application and send it to the headset for execution.
 
-Damit sollten die Projekteinstellungen in Ordnung sein. Was in der Szene alles benötigt wird, für reibungslosen VR/AR Betrieb, wird in einem anderen Wiki beschrieben.
+With that, the project settings should be in order. What is needed in the scene for smooth VR/AR operation is described in another wiki.
 
-<!-- ### Hilfreiche Unity Pakete:
-* AR Paket: <br>
+<!-- ### Useful Unity Packages:
+* AR Package: <br>
 ![](https://github.com/cgtuebingen/spatial_xr/assets/148374221/45707529-562f-4427-b0e3-30eba306ceda)
-* VR Paket: <br>
+* VR Package: <br>
 ![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148374221/050bf262-e378-41f6-878d-be0b9f051adf)
 * Universal RP (Render Pipeline)
 -->
