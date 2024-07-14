@@ -10,7 +10,7 @@ The user should be able to view the current weather at a chosen location through
 
 Inspiration: We followed two tutorials using the VFX Graph package.
 
-See Template Links here: https://www.youtube.com/watch?v=byW53_tmR58 and https://www.youtube.com/watch?v=qvcN-xDQcnM
+See Links here: https://www.youtube.com/watch?v=byW53_tmR58 and https://www.youtube.com/watch?v=qvcN-xDQcnM
 
 Implementation in Unity:
 
