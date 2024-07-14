@@ -1,6 +1,7 @@
 **Introduction**
 
 * [Welcome](https://github.com/cgtuebingen/spatial_xr/wiki)
+* [What is Weather‐Globe?](https://github.com/cgtuebingen/spatial_xr/wiki/What-is-Weather%E2%80%90Globe)
 * [Goal Definition](https://github.com/cgtuebingen/spatial_xr/wiki/Goaldefinition)
 
 **Project Configuration**
@@ -10,13 +11,14 @@
 **Development**
 * [Keyboard](https://github.com/cgtuebingen/spatial_xr/wiki/keyboard)
 * [Weather Visualisation](https://github.com/cgtuebingen/spatial_xr/wiki/Weather-Visualisation)
-* [Zoom Functionality](https://github.com/cgtuebingen/spatial_xr/wiki/Zoom-Functionality)
 * [Time Display](https://github.com/cgtuebingen/spatial_xr/wiki/Time-Display)
+* [Zoom Functionality](https://github.com/cgtuebingen/spatial_xr/wiki/Zoom-Functionality)
 * [UI](https://github.com/cgtuebingen/spatial_xr/wiki/User-Interface-(UI))
 
 **Files and Resources**
 * [Blender and Unity](https://github.com/cgtuebingen/spatial_xr/wiki/Blender-und-Unity-%E2%80%90-Dateien-&-Co.)
 * [Unity AR Scene](https://github.com/cgtuebingen/spatial_xr/wiki/Unity-AR-Scene)
+* [XR Integration](https://github.com/cgtuebingen/spatial_xr/wiki/XR-Integration)
 * [Deployment](https://github.com/cgtuebingen/spatial_xr/wiki/Deployment)
 
 **Organisational Guidelines**
