@@ -11,11 +11,10 @@ See Template Link here: https://docs.unity3d.com/Packages/com.unity.xr.interacti
 
 **Unity Implementation:**
 
-Describe the implemetation in Unity ....
 
 https://github.com/cgtuebingen/spatial_xr/assets/167622423/b2712914-868f-4103-b903-8d45f082a7fc
 
 
 **Challenges:**
-* Hand Tracking: Ensuring precise typing with hand movements?
+* Hand Tracking: Ensuring precise typing with hand movements
 
