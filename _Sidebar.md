@@ -16,7 +16,7 @@
 
 **Files and Resources**
 * [Blender and Unity](https://github.com/cgtuebingen/spatial_xr/wiki/Blender-und-Unity-%E2%80%90-Dateien-&-Co.)
-* [Unity AR Scene](https://github.com/cgtuebingen/spatial_xr/wiki/Unity-AR-Szene)
+* [Unity AR Scene](https://github.com/cgtuebingen/spatial_xr/wiki/Unity-AR-Scene)
 * [Deployment](https://github.com/cgtuebingen/spatial_xr/wiki/Deployment)
 
 **Organisational Guidelines**
