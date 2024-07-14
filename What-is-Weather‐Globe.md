@@ -10,6 +10,3 @@ Hence, the Weather Globe! The interactive XR globe that can be added to your XR 
 See the weather forecast for your destination immersively or prepare to work under the same conditions you will have on your work trip.
 
 
-
-
-![planet](https://github.com/user-attachments/assets/28ea0ccf-1d3f-4240-b091-b32c3882549b)
