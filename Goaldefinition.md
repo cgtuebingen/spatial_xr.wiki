@@ -28,6 +28,8 @@ Suggestions:
 6. Weather map and animations are loaded in hexagons
 7. 5 zoom steps with e.g. 360, 324, 252, 144, 36 hexagons each
 
+## Userstories
+
 The User should be able to:
  
 * place the Globe in his Virtual World 
