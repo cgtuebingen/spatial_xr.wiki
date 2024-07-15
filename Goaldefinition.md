@@ -2,7 +2,7 @@
 ![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148436213/53ce286e-dd40-4ecb-af54-c77f6dd9b5dc)
 
 
-###Steps
+## Steps
 1. Freely Movable Globe
 * illuminated globe with menu/temperature/searchbar/time and date 
 2. The Searchbar displays the current location, when searching a 2D keyboard pops up 
