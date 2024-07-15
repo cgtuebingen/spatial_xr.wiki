@@ -1,0 +1,13 @@
+**Goal:** Create a virtual Clock consisting with a solid 3d Body. The User should be able to change the Time to see the Weather Forecast.
+
+**User Story:**
+When i use the Globe i want to see how the weather will be at a certain time. I wanna move my fingers up and down to scroll through the Time and therefore the weatherforecast.
+
+
+**Unity Implementation & Clock Body:**
+
+https://github.com/user-attachments/assets/0d48c271-d618-4c20-9f4b-ab0cffaca961
+
+
+
+
