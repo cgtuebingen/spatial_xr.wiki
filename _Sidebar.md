@@ -11,7 +11,7 @@
 **Development**
 * [Keyboard](https://github.com/cgtuebingen/spatial_xr/wiki/keyboard)
 * [Weather Visualisation](https://github.com/cgtuebingen/spatial_xr/wiki/Weather-Visualisation)
-* [Time Display](https://github.com/cgtuebingen/spatial_xr/wiki/Time-Display)
+* [Time Display](https://github.com/cgtuebingen/spatial_xr/wiki/Clock)
 * [Zoom Functionality](https://github.com/cgtuebingen/spatial_xr/wiki/Zoom-Functionality)
 * [UI](https://github.com/cgtuebingen/spatial_xr/wiki/User-Interface-(UI))
 
