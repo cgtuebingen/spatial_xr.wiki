@@ -8,10 +8,26 @@ When i use the Globe i want to see how the weather will be at a certain time. I 
 
 ## **Unity Implementation & Clock Body:**
 
+Clock Implementation Details:
+
+* The clock model was finalized using Blender.
+
+* Interaction with the clock was implemented using 'OnTriggerEnter' and 'OnTriggerExit' methods, with 'isTrigger' enabled on the colliders.
+
+* Adjustable Time and Date: The clock's time and date can be adjusted in various increments (1, 2, or 5 steps) depending on the distance between the first and last collision points.
+
+* Preventing Irregular Times: A function was added to prevent setting irregular times.
+
+
+
 ![clock](https://github.com/user-attachments/assets/0927929f-d1c6-4f9b-9000-a0a8e426362f)
 
 https://github.com/user-attachments/assets/0d48c271-d618-4c20-9f4b-ab0cffaca961
 
+## **Challenges**
+* Clock and collider size should be adjusted again, as two colliders were often touched unintentionally during testing and thus several numbers were changed.
+
+* The time is not yet automatically changed to the time zone of a newly selected location.
 
 
 
