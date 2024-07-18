@@ -25,9 +25,9 @@ Clock Implementation Details:
 https://github.com/user-attachments/assets/0d48c271-d618-4c20-9f4b-ab0cffaca961
 
 ## **Challenges**
-* Clock and collider size should be adjusted again, as two colliders were often touched unintentionally during testing and thus several numbers were changed.
+* The sizes of the clock and colliders need to be readjusted, as testing revealed that two colliders were often unintentionally touched, leading to multiple numbers being changed.
 
-* The time is not yet automatically changed to the time zone of a newly selected location.
+* The time is not yet automatically adjusted to the time zone of a newly selected location.
 
 
 
