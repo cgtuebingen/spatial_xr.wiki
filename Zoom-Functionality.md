@@ -1,18 +1,19 @@
-**Goal:** Enable the user to zoom into a tapped location on the globe for more precise selection.
+## **Goal** 
+Enable the user to zoom into a tapped location on the globe for more precise selection.
 
 ![grafik](https://github.com/user-attachments/assets/2ed778dc-6039-4f62-b085-3ab35c6e2282)
 
 
-**User Story:** 
+## **User Story** 
 When the user taps on a location on the globe, they should be able to zoom into that specific area. This allows for choosing a more precise location.
 
-**Unity Implementation:**
+## **Unity Implementation:**
 
 
 https://github.com/user-attachments/assets/742cd050-6601-4921-bab7-66b9cb73c84d
 
 
-**Challenges:**
+## **Challenges:**
 
 ?Map Resolution: Ensuring the map is of high enough resolution to support zoom.
 
