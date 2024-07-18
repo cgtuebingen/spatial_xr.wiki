@@ -1,6 +1,9 @@
+### The complete Vison: 
 
 ![grafik](https://github.com/cgtuebingen/spatial_xr/assets/148436213/53ce286e-dd40-4ecb-af54-c77f6dd9b5dc)
 
+### The MVP
+![grafik](https://github.com/user-attachments/assets/274494a4-f320-4347-9e7a-c0e987c9b3cb)
 
 ## Steps
 1. Freely Movable Globe
