@@ -8,7 +8,7 @@ This is the Wiki Page of the cgtuebingen SpatialXR Weather Globe Project. This t
 
 
 
-### The Task:
+## The Task
 
 _Design a small interactable 3D object for XR, work as a Team and document your progress well._
 _Presents your process as well as the the product in a final Presentation._
