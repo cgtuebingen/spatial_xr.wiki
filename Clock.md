@@ -6,6 +6,8 @@ When i use the Globe i want to see how the weather will be at a certain time. I 
 
 **Unity Implementation & Clock Body:**
 
+![clock](https://github.com/user-attachments/assets/0927929f-d1c6-4f9b-9000-a0a8e426362f)
+
 https://github.com/user-attachments/assets/0d48c271-d618-4c20-9f4b-ab0cffaca961
 
 
