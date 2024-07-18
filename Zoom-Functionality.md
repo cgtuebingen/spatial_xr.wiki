@@ -1,5 +1,8 @@
 **Goal:** Enable the user to zoom into a tapped location on the globe for more precise selection.
 
+![grafik](https://github.com/user-attachments/assets/2ed778dc-6039-4f62-b085-3ab35c6e2282)
+
+
 **User Story:** 
 When the user taps on a location on the globe, they should be able to zoom into that specific area. This allows for choosing a more precise location.
 
