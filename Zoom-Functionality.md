@@ -15,8 +15,8 @@ https://github.com/user-attachments/assets/742cd050-6601-4921-bab7-66b9cb73c84d
 
 ## **Challenges:**
 
-Ensuring the map resolution is of high enough quality to support zoom.
+* Ensuring the map resolution is of high enough quality to support zoom.
 
-Mapping the Coordinates correctly on the zoomed in map allowing the selection of specific locations.
+* Mapping the Coordinates correctly on the zoomed in map allowing the selection of specific locations.
 
-Ensuring smooth and intuitive zoom controls and Interactions.
+* Ensuring smooth and intuitive zoom controls and Interactions.
