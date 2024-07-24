@@ -43,9 +43,9 @@ https://github.com/user-attachments/assets/487e604c-6d7d-4069-9eb4-e6b5a1a369ff
 
 ## **Challenges:**
 
-?3D Rendering: Accurate and appealing 3D representations of weather conditions.
+* Texturen
 
-?Interactivity: Smooth and intuitive interaction and movement of the visualization box.
+* Partikelsysteme
 
 
 
