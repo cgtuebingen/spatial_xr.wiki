@@ -24,6 +24,3 @@
 **Organisational Guidelines**
 * [Group Organizational Guidelines](https://github.com/cgtuebingen/spatial_xr/wiki/Group-Organizational-Guidelines)
 
-**Licenses**
-* [Volumetric Clouds](https://github.com/cgtuebingen/spatial_xr/wiki/Volumetric-Clouds)
-
