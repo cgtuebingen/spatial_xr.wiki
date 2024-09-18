@@ -1,6 +1,6 @@
-# Tasks for Unity and Blender Integration
 
-## Task 01: How to View a Unity Project in the Headset
+
+## How to View a Unity Project in the Headset?
 
 ### XR Setup in Unity:
 
@@ -15,7 +15,7 @@
    - Go to `Edit` -> `Project Settings` -> `XR Plug-in Management` and enable `OpenXR`.
    - Under `XR Plug-in Management`, ensure `OpenXR` is selected. Enable `Hand Interaction Poses` and `Hand Tracking Subsystem` to allow hand tracking functionality.
 
-## Task 02: How to Export from Blender
+## How to Export from Blender in Unity?
 
 Blender objects can be exported as FBX files.
 
