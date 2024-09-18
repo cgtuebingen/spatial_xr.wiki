@@ -6,7 +6,7 @@
 
 **Project Configuration**
 * [Unity Project Settings](https://github.com/cgtuebingen/spatial_xr/wiki/Projekteinstellungen-in-Unity)
-* [Unity and Blender Integration](https://github.com/cgtuebingen/spatial_xr/wiki/See-Unity-Projekt-on-the-Quest)
+* [Unity and Blender Integration](https://github.com/cgtuebingen/spatial_xr/wiki/Unity-and-Blender-Integration)
 
 **Development**
 * [Keyboard](https://github.com/cgtuebingen/spatial_xr/wiki/keyboard)
