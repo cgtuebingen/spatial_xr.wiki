@@ -24,6 +24,13 @@ Clock Implementation Details:
 
 https://github.com/user-attachments/assets/0d48c271-d618-4c20-9f4b-ab0cffaca961
 
+
+## **Clock Integration Update**
+* After creating a virtual clock, we wanted it to be part of the globe, not something separate from our main object. So, we decided to place it under the globe, resembling a watch. This way, our interactive XR globe can float above the clock, showing the current time of the selected location.
+
+
+![clock1](https://github.com/user-attachments/assets/77d6fb8e-a8e2-4008-8953-21a7a8863461)
+
 ## **Challenges**
 * The sizes of the clock and colliders need to be readjusted, as testing revealed that two colliders were often unintentionally touched, leading to multiple numbers being changed.
 
