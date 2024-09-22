@@ -21,6 +21,5 @@
 * [XR Integration](https://github.com/cgtuebingen/spatial_xr/wiki/XR-Integration)
 * [Deployment](https://github.com/cgtuebingen/spatial_xr/wiki/Deployment)
 
-**Organisational Guidelines**
-* [Group Organizational Guidelines](https://github.com/cgtuebingen/spatial_xr/wiki/Group-Organizational-Guidelines)
+
 
