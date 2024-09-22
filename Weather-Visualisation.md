@@ -13,11 +13,16 @@ Inspiration: We followed two tutorials using the VFX Graph package.
 
 See Links here: https://www.youtube.com/watch?v=byW53_tmR58 and https://www.youtube.com/watch?v=qvcN-xDQcnM
 
+
 ### **Implementation**
 
 
 ![image](https://github.com/user-attachments/assets/d1dae2aa-6496-4215-bef2-de0ebfc17071)
 
+### **Sun Update**
+Inspiration: To ensure that all the icons and the globe visually complement each other, we decided to create an updated version of the sun icon. This new design enhances the overall aesthetic of our project. Here’s how the updated sun icon looks now.
+
+![suns](https://github.com/user-attachments/assets/82acb136-11d1-4958-a5c9-9762453e3bd7)
 
 * Lightning:
 
