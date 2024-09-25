@@ -12,7 +12,7 @@ Zoom
 
 ![zoom](https://github.com/user-attachments/assets/18be5f62-e4c2-46d0-9695-dd7fec2e4788)
 
-Drag
+Swipe
 
 ![drag](https://github.com/user-attachments/assets/c12e6b4f-6736-4aaa-a733-45392480e1bc)
 
