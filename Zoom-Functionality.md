@@ -8,9 +8,13 @@ Enable the user to zoom into a tapped location on the globe for more precise sel
 When the user taps on a location on the globe, they should be able to open a zoomed in map that specific area. The user should be able to zoom in and out and swipe up/down/left/right on that map. This allows for choosing a more precise location.
 
 ## **Unity Implementation:**
+Zoom
+![zoom](https://github.com/user-attachments/assets/18be5f62-e4c2-46d0-9695-dd7fec2e4788)
 
+Drag
 
-https://github.com/user-attachments/assets/742cd050-6601-4921-bab7-66b9cb73c84d
+![drag](https://github.com/user-attachments/assets/c12e6b4f-6736-4aaa-a733-45392480e1bc)
+
 
 
 ## **Challenges:**
