@@ -9,6 +9,7 @@ When the user taps on a location on the globe, they should be able to open a zoo
 
 ## **Unity Implementation:**
 Zoom
+
 ![zoom](https://github.com/user-attachments/assets/18be5f62-e4c2-46d0-9695-dd7fec2e4788)
 
 Drag
