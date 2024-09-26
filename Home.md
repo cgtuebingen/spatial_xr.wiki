@@ -1,6 +1,9 @@
 # Welcome!
 
-[![Watch the video](https://img.youtube.com/vi/WWwvqUnk050/0.jpg)](https://youtu.be/WWwvqUnk050)
+
+***
+[![Watch the video](https://img.youtube.com/vi/WWwvqUnk050/maxresdefault.jpg)](https://youtu.be/WWwvqUnk050)
+
 
 This is the Wiki Page of the cgtuebingen SpatialXR Weather Globe Project. This team project is part of a university course program at the Eberhards Karls University Tuebingen. 
 
@@ -25,3 +28,5 @@ Your Spatial_Xr Team.
 
 
 
+
+***
