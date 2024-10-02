@@ -37,7 +37,7 @@ To type in a location you just need to hit the text, where it says "Loading" or 
 
 By clicking there a keyboard will open in front of you, where you can type in the name of a city. Hit enter on the keyboard and it will disapear and the weather in the selected city should be shown. Beware of spelling mistakes, there is no auto-correction!
 
----
+![ControllerKeyboard](https://github.com/cgtuebingen/spatial_xr/blob/main/Bilder/ControllerKeyboard.gif?raw=true)
 
 ##### Rotating the globe:
 
