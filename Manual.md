@@ -38,12 +38,13 @@ To type in a location you just need to hit the text, where it says "Loading" or 
 By clicking there a keyboard will open in front of you, where you can type in the name of a city. Hit enter on the keyboard and it will disapear and the weather in the selected city should be shown. Beware of spelling mistakes, there is no auto-correction!
 
 ![ControllerKeyboard](https://github.com/cgtuebingen/spatial_xr/blob/main/Bilder/ControllerKeyboard.gif?raw=true)
+![ControllerKeyboard](https://github.com/cgtuebingen/spatial_xr/blob/main/Bilder/FingerKeyboard.gif?raw=true)
 
 ##### Rotating the globe:
 
 To rotate the globe, take a look at the base. There you will see at the sides 2 buttons. if you hit the right one, the globe will spin clockwise. The left button will rotate the globe counterclockwise. If you cant find the buttons, take a look at the pictures below.
 
-Rotationgif
+![RotationGif](https://github.com/cgtuebingen/spatial_xr/blob/main/Bilder/Rotation.gif?raw=true)
 
 ##### Moving the globe to a different location:
 
