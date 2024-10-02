@@ -6,7 +6,7 @@ If you just want to run the apk, install it with SideQuest:
 
 If you want to open and modify it in Unity you need to have Unity (2022.3.30f1 or higher) installed. To open the project, clone our repository or download the "UnityProjekte" folder with everything in it. Now open your Unity Hub and press on add project from disk. Here select the folder where you have downloaded the project and select the folder inside the "UnityProjekte" folder. Then the project should apear in the list of available projects. Run it and have fun with it!
 
-If you want to use your own api key, search in the unity project for a script named "APIKey" and insert your own key there. We are using the free api version from https://openweathermap.org/.
+If you want to use your own api key, search in the unity project for a script named "APIKey" and insert your own key there. We are using the free api version from https://openweathermap.org/ in the build apks.
 
 If you you are using another api, please make changes if needed in the "WeatherGetter" script.
 
